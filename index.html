@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseGym — Reserva de Actividades Deportivas</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/vistas.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">PulseGym</a>
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+    <label for="menu-toggle" class="menu-icono" aria-hidden="true">&#9776;</label>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="actividades.html">Actividades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TU PARTE: Sección Hero con imagen destacada y CTA hacia actividades.html -->
+    <section class="hero">
+      <div class="contenedor">
+        <h1>Entrena a tu ritmo, reserva en segundos</h1>
+        <p>Consulta horarios en tiempo real y asegura tu plaza en nuestras clases dirigidas.</p>
+        <a href="actividades.html" class="btn-primario">Ver actividades</a>
+      </div>
+    </section>
+
+    <!-- TU PARTE: Sección de ventajas / instalaciones con Flexbox -->
+    <section class="ventajas contenedor">
+      <h2>¿Por qué entrenar con nosotros?</h2>
+      <!-- Añadir bloques flexibles -->
+    </section>
+
+    <!-- REUTILIZACIÓN: Mismo componente .card-actividad que en actividades.html -->
+    <section class="destacadas contenedor">
+      <h2>Actividades destacadas</h2>
+      <div class="lista-actividades">
+        <!-- Pegar aquí 3 tarjetas .card-actividad cuando tu compañera las defina -->
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <!-- PARTE DE TU COMPAÑERA: Columnas flexibles con contacto, horarios y aviso legal -->
+  </footer>
+</body>
+</html>

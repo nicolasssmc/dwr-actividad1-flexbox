@@ -1,0 +1,44 @@
+:root {
+  --color-primario: #e63946;
+  --color-primario-hover: #c1121f;
+  --color-oscuro: #1d3557;
+  --color-secundario: #457b9d;
+  --color-fondo: #f8f9fa;
+  --color-blanco: #ffffff;
+  --color-texto: #2b2d42;
+  --color-borde: #dee2e6;
+  --radio: 8px;
+  --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Actividades — PulseGym</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/vistas.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">PulseGym</a>
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+    <label for="menu-toggle" class="menu-icono" aria-hidden="true">&#9776;</label>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="actividades.html" aria-current="page">Actividades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <h1>Catálogo de actividades</h1>
+
+    <!-- PARTE DE TU COMPAÑERA: Barra de filtros visuales con flex-wrap -->
+    <div class="filtros-actividades">
+      <!-- Botones/etiquetas de categorías -->
+    </div>
+
+    <!-- PARTE DE TU COMPAÑERA: Listado de 6-8 tarjetas .card-actividad -->
+    <section class="lista-actividades" aria-label="Listado de actividades disponibles">
+      <article class="card-actividad">
+        <img src="img/spinning.jpg" alt="Clase de Spinning en sala">
+        <div class="card-contenido">
+          <span class="card-etiqueta">Cardio</span>
+          <h2>Spinning Intensivo</h2>
+          <p class="card-horario">Lunes y Miércoles · 18:00 - 18:50</p>
+          <p>Sesión de ciclismo indoor de alta intensidad para mejorar resistencia cardiovascular.</p>
+          <a href="#" class="btn-reservar">Reservar plaza</a>
+        </div>
+      </article>
+      <!-- Añadir el resto de tarjetas .card-actividad -->
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <!-- PARTE DE TU COMPAÑERA: Columnas flexibles con contacto, horarios y aviso legal -->
+  </footer>
+</body>
+</html>
