@@ -1,9 +1,0 @@
-git init
-git add .
-git commit -m "chore: estructura base y plantillas HTML/CSS"
-git branch -M main
-git remote add origin https://github.com/nicolasssmc/dwr-actividad1-flexbox
-git push -u origin main
-
-# Crear tu rama para empezar a trabajar:
-git checkout -b feature/landing-nav
