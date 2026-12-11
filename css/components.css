@@ -1,0 +1,100 @@
+/* =========================================
+   COMPONENTE REUTILIZABLE: .card-actividad
+   ========================================= */
+.lista-actividades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Móvil: una tarjeta por fila */
+.lista-actividades > .card-actividad {
+  flex: 1 1 100%;
+}
+
+.card-actividad {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-blanco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.card-actividad img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-cuerpo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.15rem;
+}
+
+.card-etiqueta {
+  align-self: flex-start;
+  margin: 0 0 0.5rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: #e8f0fe;
+  color: var(--color-oscuro);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.card-titulo {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+  color: var(--color-oscuro);
+}
+
+.card-horario {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+}
+
+.card-descripcion {
+  margin: 0 0 1.15rem;
+  line-height: 1.5;
+  color: var(--color-texto);
+}
+
+.btn-reservar {
+  margin-top: auto;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radio);
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-reservar:hover,
+.btn-reservar:focus-visible {
+  background: var(--color-primario-hover);
+}
+
+/* Tablet: 2 columnas */
+@media (min-width: 768px) {
+  .lista-actividades > .card-actividad {
+    flex: 1 1 calc(50% - 0.75rem);
+  }
+}
+
+/* Escritorio: 3 columnas */
+@media (min-width: 1024px) {
+  .lista-actividades > .card-actividad {
+    flex: 1 1 calc(33.333% - 1rem);
+  }
+}

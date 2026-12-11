@@ -11,44 +11,134 @@
 </head>
 <body>
   <header class="navbar">
-    <a href="index.html" class="logo">PulseGym</a>
-    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+    <a href="index.html" class="logo">Pulse<span>Gym</span></a>
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú de navegación">
     <label for="menu-toggle" class="menu-icono" aria-hidden="true">&#9776;</label>
     <nav aria-label="Navegación principal">
       <ul class="nav-links">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="actividades.html" aria-current="page">Actividades</a></li>
+        <li><a href="index.html#ventajas">Ventajas</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
   </header>
 
   <main class="contenedor">
-    <h1>Catálogo de actividades</h1>
-
-    <!-- PARTE DE TU COMPAÑERA: Barra de filtros visuales con flex-wrap -->
-    <div class="filtros-actividades">
-      <!-- Botones/etiquetas de categorías -->
+    <div class="seccion-cabecera">
+      <h1>Catálogo de actividades</h1>
+      <p>Filtra por disciplina y reserva tu plaza en la franja horaria que mejor se adapte a ti.</p>
     </div>
 
-    <!-- PARTE DE TU COMPAÑERA: Listado de 6-8 tarjetas .card-actividad -->
+    <div class="filtros-actividades" role="group" aria-label="Filtrar actividades por categoría">
+      <button class="filtro activo" type="button">Todas</button>
+      <button class="filtro" type="button">Cardio</button>
+      <button class="filtro" type="button">Fuerza</button>
+      <button class="filtro" type="button">Mente y cuerpo</button>
+    </div>
+
     <section class="lista-actividades" aria-label="Listado de actividades disponibles">
       <article class="card-actividad">
-        <img src="img/spinning.jpg" alt="Clase de Spinning en sala">
-        <div class="card-contenido">
-          <span class="card-etiqueta">Cardio</span>
-          <h2>Spinning Intensivo</h2>
-          <p class="card-horario">Lunes y Miércoles · 18:00 - 18:50</p>
-          <p>Sesión de ciclismo indoor de alta intensidad para mejorar resistencia cardiovascular.</p>
-          <a href="#" class="btn-reservar">Reservar plaza</a>
+        <img src="img/actividad-spinning.jpg" alt="Clase de Spinning">
+        <div class="card-cuerpo">
+          <p class="card-etiqueta">Cardio</p>
+          <h2 class="card-titulo">Spinning</h2>
+          <p class="card-horario">Lunes y miércoles · 18:00 - 19:00</p>
+          <p class="card-descripcion">Clase de bicicleta estática con música y cambios de ritmo. Ideal para quemar calorías y mejorar la resistencia.</p>
+          <a class="btn-reservar" href="#">Reservar</a>
         </div>
       </article>
-      <!-- Añadir el resto de tarjetas .card-actividad -->
+
+      <article class="card-actividad">
+        <img src="img/actividad-zumba.jpg" alt="Clase de Zumba">
+        <div class="card-cuerpo">
+          <p class="card-etiqueta">Cardio</p>
+          <h2 class="card-titulo">Zumba</h2>
+          <p class="card-horario">Martes y jueves · 19:00 - 20:00</p>
+          <p class="card-descripcion">Baile fitness con ritmos latinos. Se pasa el rato volando mientras trabajas todo el cuerpo.</p>
+          <a class="btn-reservar" href="#">Reservar</a>
+        </div>
+      </article>
+
+      <article class="card-actividad">
+        <img src="img/actividad-crossfit.jpg" alt="Clase de CrossFit">
+        <div class="card-cuerpo">
+          <p class="card-etiqueta">Fuerza</p>
+          <h2 class="card-titulo">CrossFit</h2>
+          <p class="card-horario">Lunes a viernes · 07:30 - 08:30</p>
+          <p class="card-descripcion">Entrenamiento funcional de alta intensidad con ejercicios variados que cambian cada día.</p>
+          <a class="btn-reservar" href="#">Reservar</a>
+        </div>
+      </article>
+
+      <article class="card-actividad">
+        <img src="img/actividad-bodypump.jpg" alt="Clase de BodyPump">
+        <div class="card-cuerpo">
+          <p class="card-etiqueta">Fuerza</p>
+          <h2 class="card-titulo">BodyPump</h2>
+          <p class="card-horario">Miércoles y viernes · 20:00 - 21:00</p>
+          <p class="card-descripcion">Tonificación con barra y discos al ritmo de la música. Muchas repeticiones con poco peso.</p>
+          <a class="btn-reservar" href="#">Reservar</a>
+        </div>
+      </article>
+
+      <article class="card-actividad">
+        <img src="img/actividad-yoga.jpg" alt="Clase de Yoga">
+        <div class="card-cuerpo">
+          <p class="card-etiqueta">Mente y cuerpo</p>
+          <h2 class="card-titulo">Yoga</h2>
+          <p class="card-horario">Martes y jueves · 10:00 - 11:00</p>
+          <p class="card-descripcion">Posturas, respiración y relajación para ganar flexibilidad y reducir el estrés.</p>
+          <a class="btn-reservar" href="#">Reservar</a>
+        </div>
+      </article>
+
+      <article class="card-actividad">
+        <img src="img/actividad-pilates.jpg" alt="Clase de Pilates">
+        <div class="card-cuerpo">
+          <p class="card-etiqueta">Mente y cuerpo</p>
+          <h2 class="card-titulo">Pilates</h2>
+          <p class="card-horario">Lunes y viernes · 17:00 - 18:00</p>
+          <p class="card-descripcion">Ejercicios de control del core y la postura. Muy recomendable para la espalda.</p>
+          <a class="btn-reservar" href="#">Reservar</a>
+        </div>
+      </article>
     </section>
   </main>
 
   <footer id="contacto" class="footer">
-    <!-- PARTE DE TU COMPAÑERA: Columnas flexibles con contacto, horarios y aviso legal -->
+    <div class="footer-columnas">
+      <section class="footer-columna">
+        <h3>Contacto</h3>
+        <p>Calle del Deporte, 12<br>02001 Albacete</p>
+        <p>Tel: <a href="tel:+34967001122">967 00 11 22</a></p>
+        <p>Email: <a href="mailto:hola@pulsegym.es">hola@pulsegym.es</a></p>
+      </section>
+      <section class="footer-columna">
+        <h3>Horarios</h3>
+        <ul>
+          <li>Lunes a viernes: 07:00 - 22:00</li>
+          <li>Sábados: 09:00 - 14:00</li>
+          <li>Domingos: cerrado</li>
+        </ul>
+      </section>
+      <section class="footer-columna">
+        <h3>Síguenos</h3>
+        <ul class="footer-redes">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-legal">
+      <ul>
+        <li><a href="#">Aviso legal</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+      <p>&copy; 2026 PulseGym. Todos los derechos reservados.</p>
+    </div>
   </footer>
 </body>
 </html>
