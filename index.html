@@ -72,38 +72,38 @@
         <a href="actividades.html" class="enlace-ver-todas">Ver catálogo completo &rarr;</a>
       </div>
 
-      <!-- Reutilización del componente .card-actividad definido para el catálogo -->
+      <!-- Reutilización del componente .card-actividad definido en css/components.css -->
       <div class="lista-actividades">
         <article class="card-actividad">
-          <img src="img/spinning.jpg" alt="Clase de Spinning Intensivo">
-          <div class="card-contenido">
-            <span class="card-etiqueta">Cardio</span>
-            <h3>Spinning Intensivo</h3>
-            <p class="card-horario">Lunes y Miércoles · 18:00 - 18:50</p>
-            <p>Ciclismo indoor de alta intensidad para mejorar la resistencia cardiovascular.</p>
-            <a href="actividades.html" class="btn-reservar">Reservar plaza</a>
+          <img src="img/actividad-spinning.jpg" alt="Clase de Spinning">
+          <div class="card-cuerpo">
+            <p class="card-etiqueta">Cardio</p>
+            <h3 class="card-titulo">Spinning</h3>
+            <p class="card-horario">Lunes y miércoles · 18:00 - 19:00</p>
+            <p class="card-descripcion">Clase de bicicleta estática con música y cambios de ritmo. Ideal para quemar calorías y mejorar la resistencia.</p>
+            <a class="btn-reservar" href="actividades.html">Reservar</a>
           </div>
         </article>
 
         <article class="card-actividad">
-          <img src="img/yoga.jpg" alt="Clase de Yoga Vinyasa">
-          <div class="card-contenido">
-            <span class="card-etiqueta">Cuerpo-Mente</span>
-            <h3>Yoga Vinyasa</h3>
-            <p class="card-horario">Martes y Jueves · 10:00 - 11:00</p>
-            <p>Secuencias dinámicas de movilidad, respiración y control postural.</p>
-            <a href="actividades.html" class="btn-reservar">Reservar plaza</a>
+          <img src="img/actividad-yoga.jpg" alt="Clase de Yoga">
+          <div class="card-cuerpo">
+            <p class="card-etiqueta">Mente y cuerpo</p>
+            <h3 class="card-titulo">Yoga</h3>
+            <p class="card-horario">Martes y jueves · 10:00 - 11:00</p>
+            <p class="card-descripcion">Posturas, respiración y relajación para ganar flexibilidad y reducir el estrés.</p>
+            <a class="btn-reservar" href="actividades.html">Reservar</a>
           </div>
         </article>
 
         <article class="card-actividad">
-          <img src="img/cross-training.jpg" alt="Clase de Cross Training">
-          <div class="card-contenido">
-            <span class="card-etiqueta">Fuerza</span>
-            <h3>Cross Training</h3>
-            <p class="card-horario">Viernes · 19:00 - 20:00</p>
-            <p>Circuito funcional de fuerza y acondicionamiento metabólico por intervalos.</p>
-            <a href="actividades.html" class="btn-reservar">Reservar plaza</a>
+          <img src="img/actividad-crossfit.jpg" alt="Clase de CrossFit">
+          <div class="card-cuerpo">
+            <p class="card-etiqueta">Fuerza</p>
+            <h3 class="card-titulo">CrossFit</h3>
+            <p class="card-horario">Lunes a viernes · 07:30 - 08:30</p>
+            <p class="card-descripcion">Entrenamiento funcional de alta intensidad con ejercicios variados que cambian cada día.</p>
+            <a class="btn-reservar" href="actividades.html">Reservar</a>
           </div>
         </article>
       </div>
@@ -111,25 +111,37 @@
   </main>
 
   <footer id="contacto" class="footer">
-    <div class="contenedor footer-contenido">
-      <div class="footer-col">
-        <h3>PulseGym</h3>
-        <p>Av. del Deporte 42, Albacete</p>
-        <p>Tel: 967 00 11 22 · hola@pulsegym.es</p>
-      </div>
-      <div class="footer-col">
-        <h4>Horario del centro</h4>
-        <p>Lunes a Viernes: 07:00 – 22:30</p>
-        <p>Sábados y Domingos: 09:00 – 15:00</p>
-      </div>
-      <div class="footer-col">
-        <h4>Información legal</h4>
-        <ul class="footer-links">
-          <li><a href="#">Aviso legal</a></li>
-          <li><a href="#">Política de privacidad</a></li>
-          <li><a href="#">Normativa de reservas</a></li>
+    <div class="footer-columnas">
+      <section class="footer-columna">
+        <h3>Contacto</h3>
+        <p>Calle del Deporte, 12<br>02001 Albacete</p>
+        <p>Tel: <a href="tel:+34967001122">967 00 11 22</a></p>
+        <p>Email: <a href="mailto:hola@pulsegym.es">hola@pulsegym.es</a></p>
+      </section>
+      <section class="footer-columna">
+        <h3>Horarios</h3>
+        <ul>
+          <li>Lunes a viernes: 07:00 - 22:00</li>
+          <li>Sábados: 09:00 - 14:00</li>
+          <li>Domingos: cerrado</li>
         </ul>
-      </div>
+      </section>
+      <section class="footer-columna">
+        <h3>Síguenos</h3>
+        <ul class="footer-redes">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-legal">
+      <ul>
+        <li><a href="#">Aviso legal</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+      <p>&copy; 2026 PulseGym. Todos los derechos reservados.</p>
     </div>
   </footer>
 </body>

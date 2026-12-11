@@ -97,21 +97,23 @@
   object-fit: cover;
 }
 
-/* Sección Ventajas */
-.ventajas {
-  padding-top: 2.5rem;
-}
-
+/* Cabeceras de sección */
 .seccion-cabecera {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.4rem;
   margin-bottom: 1.5rem;
 }
 
+.seccion-cabecera h1,
 .seccion-cabecera h2 {
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   color: var(--color-oscuro);
+}
+
+/* Sección Ventajas */
+.ventajas {
+  padding-top: 2.5rem;
 }
 
 .ventajas-lista {
@@ -159,9 +161,6 @@
   text-decoration: underline;
 }
 
-/* =========================================
-   TABLET (>= 768px)
-   ========================================= */
 @media (min-width: 768px) {
   .hero {
     padding: 3.5rem 0;
@@ -197,9 +196,6 @@
   }
 }
 
-/* =========================================
-   ESCRITORIO (>= 1024px)
-   ========================================= */
 @media (min-width: 1024px) {
   .hero {
     padding: 4.5rem 0;
@@ -218,8 +214,33 @@
   }
 
   .ventaja-item {
-    flex: 1; /* 3 columnas iguales en escritorio */
+    flex: 1;
   }
 }
 
-/* --- ESPACIO RESERVADO PARA FILTROS DE CATÁLOGO (CRIS) --- */
+/* =========================================
+   CATÁLOGO: BARRA DE FILTROS (CRISTINA)
+   ========================================= */
+.filtros-actividades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.filtro {
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--color-primario);
+  border-radius: 999px;
+  background: var(--color-blanco);
+  color: var(--color-primario);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filtro:hover,
+.filtro.activo {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+}
