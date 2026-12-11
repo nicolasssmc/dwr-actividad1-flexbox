@@ -11,45 +11,126 @@
 </head>
 <body>
   <header class="navbar">
-    <a href="index.html" class="logo">PulseGym</a>
-    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+    <a href="index.html" class="logo">Pulse<span>Gym</span></a>
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú de navegación">
     <label for="menu-toggle" class="menu-icono" aria-hidden="true">&#9776;</label>
     <nav aria-label="Navegación principal">
       <ul class="nav-links">
         <li><a href="index.html" aria-current="page">Inicio</a></li>
         <li><a href="actividades.html">Actividades</a></li>
+        <li><a href="#ventajas">Ventajas</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- TU PARTE: Sección Hero con imagen destacada y CTA hacia actividades.html -->
     <section class="hero">
-      <div class="contenedor">
-        <h1>Entrena a tu ritmo, reserva en segundos</h1>
-        <p>Consulta horarios en tiempo real y asegura tu plaza en nuestras clases dirigidas.</p>
-        <a href="actividades.html" class="btn-primario">Ver actividades</a>
+      <div class="contenedor hero-contenido">
+        <div class="hero-texto">
+          <span class="hero-badge">Reservas online 24/7</span>
+          <h1>Entrena a tu ritmo, reserva tu plaza en segundos</h1>
+          <p>Consulta las franjas horarias disponibles, elige tu disciplina favorita y asegura tu sitio en sala desde cualquier dispositivo.</p>
+          <div class="hero-acciones">
+            <a href="actividades.html" class="btn-primario">Reservar actividad</a>
+            <a href="#destacadas" class="btn-secundario">Ver clases populares</a>
+          </div>
+        </div>
+        <div class="hero-imagen">
+          <img src="img/hero-gym.jpg" alt="Zona de entrenamiento funcional en PulseGym">
+        </div>
       </div>
     </section>
 
-    <!-- TU PARTE: Sección de ventajas / instalaciones con Flexbox -->
-    <section class="ventajas contenedor">
-      <h2>¿Por qué entrenar con nosotros?</h2>
-      <!-- Añadir bloques flexibles -->
+    <section id="ventajas" class="ventajas contenedor">
+      <div class="seccion-cabecera">
+        <h2>¿Por qué entrenar con nosotros?</h2>
+        <p>Un sistema pensado para aprovechar cada sesión sin esperas ni aglomeraciones.</p>
+      </div>
+      <div class="ventajas-lista">
+        <article class="ventaja-item">
+          <h3>Reserva instantánea</h3>
+          <p>Gestiona tus franjas horarias desde el móvil o el ordenador en menos de tres clics.</p>
+        </article>
+        <article class="ventaja-item">
+          <h3>Aforo controlado</h3>
+          <p>Plazas limitadas por actividad para garantizar espacio y material disponible para todos.</p>
+        </article>
+        <article class="ventaja-item">
+          <h3>Entrenadores certificados</h3>
+          <p>Sesiones guiadas de cardio, fuerza y cuerpo-mente adaptadas a todos los niveles.</p>
+        </article>
+      </div>
     </section>
 
-    <!-- REUTILIZACIÓN: Mismo componente .card-actividad que en actividades.html -->
-    <section class="destacadas contenedor">
-      <h2>Actividades destacadas</h2>
+    <section id="destacadas" class="destacadas contenedor">
+      <div class="destacadas-top">
+        <div class="seccion-cabecera">
+          <h2>Actividades destacadas</h2>
+          <p>Las sesiones más demandadas de esta semana.</p>
+        </div>
+        <a href="actividades.html" class="enlace-ver-todas">Ver catálogo completo &rarr;</a>
+      </div>
+
+      <!-- Reutilización del componente .card-actividad definido para el catálogo -->
       <div class="lista-actividades">
-        <!-- Pegar aquí 3 tarjetas .card-actividad cuando tu compañera las defina -->
+        <article class="card-actividad">
+          <img src="img/spinning.jpg" alt="Clase de Spinning Intensivo">
+          <div class="card-contenido">
+            <span class="card-etiqueta">Cardio</span>
+            <h3>Spinning Intensivo</h3>
+            <p class="card-horario">Lunes y Miércoles · 18:00 - 18:50</p>
+            <p>Ciclismo indoor de alta intensidad para mejorar la resistencia cardiovascular.</p>
+            <a href="actividades.html" class="btn-reservar">Reservar plaza</a>
+          </div>
+        </article>
+
+        <article class="card-actividad">
+          <img src="img/yoga.jpg" alt="Clase de Yoga Vinyasa">
+          <div class="card-contenido">
+            <span class="card-etiqueta">Cuerpo-Mente</span>
+            <h3>Yoga Vinyasa</h3>
+            <p class="card-horario">Martes y Jueves · 10:00 - 11:00</p>
+            <p>Secuencias dinámicas de movilidad, respiración y control postural.</p>
+            <a href="actividades.html" class="btn-reservar">Reservar plaza</a>
+          </div>
+        </article>
+
+        <article class="card-actividad">
+          <img src="img/cross-training.jpg" alt="Clase de Cross Training">
+          <div class="card-contenido">
+            <span class="card-etiqueta">Fuerza</span>
+            <h3>Cross Training</h3>
+            <p class="card-horario">Viernes · 19:00 - 20:00</p>
+            <p>Circuito funcional de fuerza y acondicionamiento metabólico por intervalos.</p>
+            <a href="actividades.html" class="btn-reservar">Reservar plaza</a>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
   <footer id="contacto" class="footer">
-    <!-- PARTE DE TU COMPAÑERA: Columnas flexibles con contacto, horarios y aviso legal -->
+    <div class="contenedor footer-contenido">
+      <div class="footer-col">
+        <h3>PulseGym</h3>
+        <p>Av. del Deporte 42, Albacete</p>
+        <p>Tel: 967 00 11 22 · hola@pulsegym.es</p>
+      </div>
+      <div class="footer-col">
+        <h4>Horario del centro</h4>
+        <p>Lunes a Viernes: 07:00 – 22:30</p>
+        <p>Sábados y Domingos: 09:00 – 15:00</p>
+      </div>
+      <div class="footer-col">
+        <h4>Información legal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Normativa de reservas</a></li>
+        </ul>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

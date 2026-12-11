@@ -1,0 +1,102 @@
+/* =========================================
+   HEADER Y NAVEGACIÓN ADAPTABLE (MOBILE FIRST)
+   ========================================= */
+.navbar {
+  background-color: var(--color-oscuro);
+  color: var(--color-blanco);
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-blanco);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.logo span {
+  color: var(--color-primario);
+}
+
+.menu-checkbox {
+  display: none;
+}
+
+.menu-icono {
+  font-size: 1.65rem;
+  cursor: pointer;
+  user-select: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.navbar nav {
+  width: 100%;
+}
+
+.nav-links {
+  list-style: none;
+  display: none; /* Oculto en móvil hasta pulsar el menú */
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.menu-checkbox:checked ~ nav .nav-links {
+  display: flex;
+}
+
+.nav-links a {
+  color: var(--color-blanco);
+  text-decoration: none;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radio);
+  display: block;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a[aria-current="page"] {
+  background-color: var(--color-primario);
+}
+
+/* =========================================
+   TABLET Y ESCRITORIO (>= 768px)
+   ========================================= */
+@media (min-width: 768px) {
+  .menu-icono {
+    display: none;
+  }
+
+  .navbar nav {
+    width: auto;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+    gap: 1rem;
+  }
+}
+
+/* --- ESPACIO RESERVADO PARA EL FOOTER (CRIS) --- */
